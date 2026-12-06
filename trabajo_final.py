@@ -14,7 +14,7 @@ def clasificacion_compromisos(duracion, clics):
     else:
         return "Medio"
 
-print("IINFORMES DE LOS COMPROMISO DE LOS CLIENTES")
+print("informe completo de los compromisos de los clientes")
 print("-" * 35)
 
 for fila in sesiones:
